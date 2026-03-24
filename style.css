@@ -1,0 +1,55 @@
+/* Reset básico */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body { background-color: #f4f7f6; color: #333; line-height: 1.6; }
+
+header { background: #2c3e50; padding: 1rem; position: sticky; top: 0; z-index: 100; }
+header ul { display: flex; justify-content: center; list-style: none; gap: 20px; }
+header a { color: white; text-decoration: none; font-weight: bold; }
+
+main { max-width: 900px; margin: 20px auto; padding: 20px; }
+
+#sobre { text-align: center; margin-bottom: 40px; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+
+/* Botão WhatsApp */
+.btn-whatsapp {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #25d366;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Grid de Projetos */
+.grid-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 4px solid #2c3e50;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card a {
+    margin-top: 10px;
+    color: #2c3e50;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #2c3e50;
+    padding: 5px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+footer { text-align: center; padding: 20px; font-size: 0.9rem; color: #666; }
